@@ -1,0 +1,49 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.readings
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.readings (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.readings
+
+NOTE: PROC CONTENTS: OUT=readings_ov created with 2 variables
+NOTE: PROC CONTENTS: data=work.readings obs=5 vars=2 (NOPRINT)
+NOTE: DATA work.readings_ov
+
+
+NOTE: Read 2 rows from work.readings_ov.
+NOTE: Wrote work.readings_ov (2 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.readings_ov
+
+
+NOTE: Read 2 rows from work.readings_ov.
+NOTE: Wrote work.readings_ov (2 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.xxx
+
+
+NOTE: Read 1 rows from work.readings_ov.
+NOTE: Wrote work.xxx (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+&nobs.
+WARNING: Apparent symbolic reference NOBS not resolved.
+NOTE: DATA work.xxx
+
+
+NOTE: Read 1 rows from work.xxx.
+NOTE: Wrote work.xxx (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: readings has            5 observations.

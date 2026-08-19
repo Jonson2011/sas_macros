@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $deptfmt defined (3 ranges).
+NOTE: DATA work.visits
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote work.visits (7 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS CSVALL: Destination opened (file=visits_by_dept.csv).
+NOTE: PROC TABULATE
+NOTE: ODS CSVALL: Output written to /tmp/work/r_bac607b90a674ae88b4cd82e913293f6/visits_by_dept.csv.

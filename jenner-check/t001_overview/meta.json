@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_overview",
+  "source_file": "explore_macros/TUCong V2_3_1 SAS Macros - Explore Dataset.sas",
+  "source_blob_sha": "3fba13e24e08f265f046186e57e2aa1e29a36a50",
+  "source_commit": "60117a86d76867e004ee95a58ff6917c460eafbf",
+  "notes": "%overview(lib,ds) is a one-line PROC CONTENTS wrapper; wrote a small inline mock roster dataset (no caller or sample data shipped in repo) and called it directly."
+}

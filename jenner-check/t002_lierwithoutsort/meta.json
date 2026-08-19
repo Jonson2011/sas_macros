@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lierwithoutsort",
+  "source_file": "merge_macros/TUCong V2_3_1 SAS Macros - Merge Datasets.sas",
+  "source_blob_sha": "ffebd1c1b89ff6dff6a75d06874a7617ad3fa62d",
+  "source_commit": "60117a86d76867e004ee95a58ff6917c460eafbf",
+  "notes": "%lierwithoutsort(lib,dbs_target,dbs1,dbs1_domfeu,dbs2,dbs2_domfeu,key) does a pre-sorted MERGE BY key with IN=-flag join-direction logic; called with dbs1_domfeu=1/dbs2_domfeu=0 (left join) against two small inline mock datasets (orders, customers) pre-sorted by the join key as the macro expects."
+}

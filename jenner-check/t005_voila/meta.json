@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_voila",
+  "source_file": "analyze_macros/TUCong V2_3_1 SAS Macros - Analyze Datasets.sas",
+  "source_blob_sha": "35dd7467764d9c3783a8c5a6abfddc15996c22bf",
+  "source_commit": "60117a86d76867e004ee95a58ff6917c460eafbf",
+  "notes": "%voila(lb,ds,oudecsv,cat1,fm1,ana1,stat1) is the base member of the library's PROC TABULATE + ODS CSVALL 'voila*' family; called with a small inline mock clinic-visit dataset and a $ department format, oudecsv left as a plain relative filename stem per the macro's own contract (no hardcoded path in the macro itself)."
+}

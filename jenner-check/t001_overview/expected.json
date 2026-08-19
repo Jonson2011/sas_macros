@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T08:20:00Z",
+  "_captured_run_id": "r_bf6692ca40fa4b32af74da477c35724a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.roster (8 rows, 6 columns).",
+    "NOTE: PROC CONTENTS data=work.roster",
+    "NOTE: PROC CONTENTS completed: 8 observations, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

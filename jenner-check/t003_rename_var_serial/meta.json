@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_rename_var_serial",
+  "source_file": "process_macros/TUCong V2_3_1 - SAS Macros - Process Datasets.sas",
+  "source_blob_sha": "0791230ff6faecb360494f167276a6add85ecbc0",
+  "source_commit": "60117a86d76867e004ee95a58ff6917c460eafbf",
+  "notes": "%rename_var_serial(lib,ds,VarSerial_stem,varlist) walks a colon-terminated varlist char by char and RENAMEs stem1..stemN to the parsed names; called with the file's own commented-out example pattern (col1..col5 -> N_2007:MIN_2007:...) against a small inline mock stats dataset."
+}

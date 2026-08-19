@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T08:25:00Z",
+  "_captured_run_id": "r_73c1f8a6f5b1400293129b0a97b5f91d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.orders_joined (4 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

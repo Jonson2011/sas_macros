@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_expcsv",
+  "source_file": "export_macros/TUCong V2_3_1 SAS Macros - Export Datasets.sas",
+  "source_blob_sha": "1e3e28d47e1127dbf2c030e4fa42624188ecfa56",
+  "source_commit": "60117a86d76867e004ee95a58ff6917c460eafbf",
+  "notes": "%expcsv(lib,ds,outfolder) wraps PROC EXPORT dbms=csv; the macro's hardcoded outfolder.\\ds..csv Windows backslash join was swapped to a forward-slash relative path so it runs on a non-Windows host, everything else untouched. Called against a small inline mock product-catalog dataset."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T08:45:00Z",
+  "_captured_run_id": "r_373746e6ed6342b5a1245cdbfb23845f",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: PROC CONTENTS: OUT=readings_ov created with 2 variables",
+    "WARNING: Apparent symbolic reference NOBS not resolved.",
+    "NOTE: readings has            5 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["Apparent symbolic reference NOBS not resolved."]}
+}
