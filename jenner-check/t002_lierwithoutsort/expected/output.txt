@@ -1,0 +1,8 @@
+
+order_id  cust_id  amount  cust_name
+--------  -------  ------  ---------
+       1      100     250  Acme
+       2      100      75  Acme
+       3      200     400  Globex
+       4      300      60
+

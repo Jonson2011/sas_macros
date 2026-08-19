@@ -1,0 +1,11 @@
+{
+  "_captured_at": "2026-08-19T08:41:00Z",
+  "_captured_run_id": "r_010cb94ca1bb4d2c9faf7bd12ed3f8fd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Exported 3 rows to ./products.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

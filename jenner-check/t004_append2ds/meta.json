@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_append2ds",
+  "source_file": "process_macros/TUCong V2_3_1 - SAS Macros - Process Datasets.sas",
+  "source_blob_sha": "0791230ff6faecb360494f167276a6add85ecbc0",
+  "source_commit": "60117a86d76867e004ee95a58ff6917c460eafbf",
+  "notes": "%Append2DS(lb,ds1,ds2,ds_target) stacks two datasets via DATA step SET ds1 ds2; called against two small inline mock monthly-sales datasets sharing the same columns."
+}

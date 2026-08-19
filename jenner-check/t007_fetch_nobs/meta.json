@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_fetch_nobs",
+  "source_file": "control_macros/TUCong V2_3_1 SAS Macros - Control Workflows.sas",
+  "source_blob_sha": "055ce576289b33c9d52fb1935cf1272fa5057be7",
+  "source_commit": "60117a86d76867e004ee95a58ff6917c460eafbf",
+  "notes": "%fetch_nobs(lib,db) composes %ov3 (explore_macros) and %dd/%td (process_macros) to leave a dataset's obs count in macro var &nobs via CALL SYMPUT; all three helper macros reproduced verbatim alongside it and exercised against a small inline mock sensor-readings dataset. The macro's own internal %put &nobs.; (inside its body, before the enclosing DATA step's CALL SYMPUT actually executes at DATA-step runtime) resolves too early and emits a real WARNING + exit_code=1 in both SAS and Jenner -- a pre-existing macro-vs-DATA-step timing quirk in the library's own code, not a caller issue; &nobs is correctly available to code *after* the macro call, as our trailing %put demonstrates. Pinned faithfully rather than reworded away."
+}

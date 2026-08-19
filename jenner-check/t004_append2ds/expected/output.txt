@@ -1,0 +1,8 @@
+
+region  amount
+------  ------
+North     1200
+South      900
+North     1100
+East       700
+

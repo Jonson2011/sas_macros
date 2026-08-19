@@ -1,0 +1,21 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.roster
+Observations:  8
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  dept        Char     10          
+  2  emp_id       Num      8          
+  3  first_name  Char     20          
+  4  hire_date    Num      8  DATE9.  
+  5  last_name   Char     20          
+  6  salary       Num      8          
+
+-------------------------------------------------------------------------------
+
